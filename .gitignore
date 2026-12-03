@@ -1,0 +1,17 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+
+# uv cache (kept locally because ~/.cache/uv may be read-only in some setups)
+.uv-cache/
+
+# Test / tooling caches
+.pytest_cache/
+
+# Sample / generated output files
+sample.pdf
+notes.txt
+result.md
+yellow.md
+*.out.md
